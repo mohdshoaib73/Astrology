@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cosmic Astro Profile</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- subtle star layers -->
+  <canvas class="stars" id="stars"></canvas>
+  <canvas class="twinkles" id="twinkles"></canvas>
+
+  <div class="wrap">
+    <header>
+      <div class="pill">No backend • Pure HTML + CSS + JS</div>
+      <h1>Cosmic Astro Profile</h1>
+      <p>Enter your details and let the cosmos craft a playful personality reading based on your name, birth date, and zodiac energy. It’s for fun ✨</p>
+    </header>
+
+    <section class="card grid" aria-label="Cosmic Input">
+      <div class="orb one"></div>
+      <div class="orb two"></div>
+
+      <div>
+        <div class="inputs">
+          <div class="field">
+            <label class="label" for="first">First Name</label>
+            <input id="first" class="pretty" type="text" placeholder="eg. Aisha" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label class="label" for="last">Last Name</label>
+            <input id="last" class="pretty" type="text" placeholder="eg. Khan" autocomplete="off" />
+          </div>
+        </div>
+
+        <div style="height:12px"></div>
+        <div class="label" style="position:static; margin:0 0 6px 2px">Date of Birth</div>
+        <div class="dob">
+          <input id="day" class="pretty" type="number" inputmode="numeric" placeholder="Day" min="1" max="31" />
+          <input id="month" class="pretty" type="number" inputmode="numeric" placeholder="Month" min="1" max="12" />
+          <input id="year" class="pretty" type="number" inputmode="numeric" placeholder="Year" min="1900" max="2100" />
+        </div>
+
+        <div style="height:16px"></div>
+        <button class="btn" id="reveal">Reveal My Cosmic Profile</button>
+        <div id="note" style="margin-top:10px; color:#ffd4a6; font-size:13px; display:none"></div>
+      </div>
+
+      <div class="side">
+        <div class="emoji" id="side-emoji">🔮</div>
+        <div class="pill" id="side-pill">Awaiting the stars…</div>
+        <div style="font-size:14px; color:#cfcdf1">We don’t store anything. Everything runs in your browser.</div>
+      </div>
+    </section>
+
+    <section class="result" id="result">
+      <div class="result-card">
+        <h2 style="margin:0">Hi <span id="hello-name"></span>! Here’s your playful astrology read:</h2>
+        <p id="synopsis" style="margin:6px 0 0; color:#dcdaf9"></p>
+        <div class="result-grid">
+          <div class="fact">
+            <h4>Zodiac Sign</h4>
+            <p id="zodiac"></p>
+          </div>
+          <div class="fact">
+            <h4>Life Path Number</h4>
+            <p id="life"></p>
+          </div>
+          <div class="fact">
+            <h4>Name Vibe</h4>
+            <p id="namevibe"></p>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        For entertainment only. Not a substitute for professional advice.
+      </footer>
+    </section>
+  </div>
+
+  <script src="./first.js"></script>
+</body>
+</html>
